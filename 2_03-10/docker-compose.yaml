@@ -23,4 +23,6 @@ services:
       - POSTGRES_USER=db
       - POSTGRES_DB=db
     restart: unless-stopped
+    volumes:
+      - ./database:/var/lib/postgresql
       
