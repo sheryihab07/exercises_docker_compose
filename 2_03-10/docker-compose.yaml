@@ -16,6 +16,13 @@ services:
       - 5001:5001
   redis:
     image: redis
+  nginx:
+    image: nginx
+    ports:
+      - 8000:80
+    volumes:
+      - ./nginx_conf:/etc/nginx/nginx.conf 
+
   db:
     image: postgres:18
     environment:
