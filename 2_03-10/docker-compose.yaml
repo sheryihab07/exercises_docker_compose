@@ -8,13 +8,9 @@ services:
       - POSTGRES_HOST=db
       - POSTGRES_USER=db
       - POSTGRES_DATABASE=db
-    ports: 
-      - 8080:8080
     restart: unless-stopped
   frontend:
     image: sheryihab/example-frontend:2.9
-    ports:
-      - 5001:5001
   redis:
     image: redis
   nginx:
